@@ -114,7 +114,7 @@ Exploration of AI tools and automation opportunities to improve operational effi
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   
-  <a href="leydi.lcm@gmail.com">
+  <a href="mailto:leydi.lcm@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
